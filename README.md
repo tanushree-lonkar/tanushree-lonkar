@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Tanushree Lonkar! 👋
 
-<!--
-**tanushree-lonkar/tanushree-lonkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Second-Year B.Tech Electronics & Telecommunication Engineering Student
 
-Here are some ideas to get you started:
+## About Me
+- Interested in Embedded Systems and IoT.
+- Currently learning C Programming and ESP32.
+- Exploring Electronics and Hardware Development.
+- Enjoy building practical engineering projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills I'm Learning
+- C Programming
+- ESP32 and Arduino
+- Digital Electronics
+- IoT
+- Sensor Interfacing
+
+## Projects
+- IoT Based Smart Shopping Trolley with Automatic Billing System
+
+## Currently Exploring
+- Embedded Systems
+- Microcontrollers
+- Communication Protocols
+
+## Connect With Me
+- LinkedIn: Add your LinkedIn profile URL here.
